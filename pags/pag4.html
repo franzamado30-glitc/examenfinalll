@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danzas de La Paz</title>
+
+    <link rel="stylesheet" href="../estilos/estilo1.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <header class="cabecera">
+      
+        <h3>Examen de Franz Amado</h3>
+    </header>
+
+    
+    <section class="banner">
+        <img src="../img/bella la paz copia.jpg" alt="La Paz">
+    </section>
+
+  
+    <section class="contenido">
+
+        <h2>DANZAS DE LA PAZ</h2>
+
+        <p>
+            Complete el siguiente formulario acerca de las
+            danzas tradicionales del Departamento de La Paz.
+        </p>
+
+        <br>
+
+        <form id="formDanzas">
+
+            <label><b>Nombre Completo:</b></label><br>
+            <input type="text" id="nombre">
+            <br><br>
+
+            <label><b>Edad:</b></label><br>
+            <input type="number" id="edad">
+            <br><br>
+
+            <label><b>¿Qué danza de La Paz te gustaría bailar?</b></label><br>
+            <select id="danzaFavorita">
+                <option>Morenada</option>
+                <option>Caporales</option>
+                <option>Llamerada</option>
+                <option>Kullawada</option>
+                <option>Tinku</option>
+                <option>Diablada</option>
+            </select>
+
+            <br><br>
+
+            <label><b>¿Cuándo fue la última vez que bailaste?</b></label><br>
+            <input type="date" id="ultimaVez">
+            <br><br>
+
+            <label><b>¿Cuántas danzas de La Paz conoces?</b></label><br>
+            <input type="number" id="cantidadDanzas">
+            <br><br>
+
+            <label><b>¿Cuál es tu danza preferida?</b></label><br>
+            <input type="text" id="preferida">
+            <br><br>
+
+            <label>
+                <b>¿Participaste alguna vez en una entrada folklórica?</b>
+            </label>
+            <br>
+
+            <input type="radio" name="entrada" value="Sí"> Sí
+            <input type="radio" name="entrada" value="No"> No
+
+            <br><br>
+
+            <label>
+                <b>¿Por qué te gustan las danzas paceñas?</b>
+            </label>
+            <br>
+
+            <textarea
+                id="comentario"
+                rows="4"
+                cols="50">
+            </textarea>
+
+            <br><br>
+
+            <button
+                type="button"
+                onclick="enviarFormulario()">
+                Enviar Datos
+            </button>
+
+            <button type="reset">
+                Limpiar Datos
+            </button>
+
+        </form>
+
+        <br><hr><br>
+
+
+        <div id="resultado">
+
+            <h3>DATOS REGISTRADOS</h3>
+
+            <p><b>Nombre:</b> <span id="rNombre"></span></p>
+
+            <p><b>Edad:</b> <span id="rEdad"></span></p>
+
+            <p><b>Danza que desea bailar:</b> <span id="rDanza"></span></p>
+
+            <p><b>Última vez que bailó:</b> <span id="rFecha"></span></p>
+
+            <p><b>Danzas que conoce:</b> <span id="rCantidad"></span></p>
+
+            <p><b>Danza preferida:</b> <span id="rPreferida"></span></p>
+
+            <p><b>Participó en entrada folklórica:</b> <span id="rEntrada"></span></p>
+
+            <p><b>Comentario:</b> <span id="rComentario"></span></p>
+
+        </div>
+
+    </section>
+
+    <nav class="menu">
+
+        <ul>
+            <li><a href="../index.html">1. Bienvenida</a></li>
+            <li><a href="pag1.html">2. Historia</a></li>
+            <li><a href="pag2.html">3. Personajes</a></li>
+            <li><a href="pag3.html">4. Platos Típicos</a></li>
+            <li><a href="#">5. Danzas</a></li>
+        </ul>
+
+    </nav>
+
+</div>
+
+<script src="../java/java.js"> </script>
+
+
+

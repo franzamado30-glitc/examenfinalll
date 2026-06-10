@@ -1,0 +1,82 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:yellow;
+    font-family:Arial, sans-serif;
+}
+
+.contenedor{
+    width:98%;
+    min-height:100vh;
+    margin:10px auto;
+    border:10px solid black;
+}
+
+/* DIVISIÓN 1 */
+.cabecera{
+    background:#87CEEB; /* Celeste */
+    padding:35px;
+    border-bottom:8px solid black;
+    text-align:center;
+}
+
+.cabecera h1{
+    color:blue;
+    font-size:45px;
+}
+
+/* DIVISIÓN 2 */
+.banner{
+    background:#FFD700; /* Dorado */
+    border-bottom:8px solid black;
+    padding:10px;
+}
+
+.banner img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+/* DIVISIÓN 3 */
+.contenido{
+    background:#90EE90; /* Verde claro */
+    min-height:400px;
+    padding:30px;
+    border-bottom:8px solid black;
+}
+
+.contenido h2{
+    font-size:60px;
+    color:black;
+    margin-bottom:20px;
+}
+
+/* DIVISIÓN 4 */
+.menu{
+    background:#FFA07A; /* Salmón */
+    padding:25px;
+}
+
+.menu ul{
+    list-style:none;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:green;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    text-decoration:underline;
+}
